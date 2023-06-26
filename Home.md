@@ -71,6 +71,7 @@ password="" # redis 密码
 db=0 # 默认连接库
 
 [server]
+jwtKey="testhe jwt" # 你的jwt key
 port=":8080" # 服务端口
 useHttps=false # 是否使用https
 httpsKey=""
